@@ -24,6 +24,9 @@ Diekstrak secara statis dari `by.green.tuber.apk` (di dalam `GreenTuber+block+ad
 | `https://www.youtube.com/feed/trending` | Daftar video trending |
 | `https://i.ytimg.com/vi/` | CDN thumbnail video |
 | `/api/timedtext` | Pengambilan subtitle / caption video |
+| `https://www.youtube.com/youtubei/v1/reel/reel_item_watch` | Pemutaran / detail item **YouTube Shorts** (`reelWatchEndpoint`) |
+| `https://www.youtube.com/youtubei/v1/reel/reel_watch_sequence` | Feed / urutan swipe **YouTube Shorts** (`REEL_WATCH_INPUT_TYPE_SEEDLESS`) |
+| `https://www.youtube.com/shorts/<videoId>` | URL web / link handler YouTube Shorts (`/shorts/`) |
 
 ---
 
