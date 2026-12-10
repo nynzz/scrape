@@ -14,6 +14,7 @@ Dokumentasi referensi endpoint API publik/katalog hasil inspeksi statis APK Andr
 | **MANGA Plus by SHUEISHA** | `jp.co.shueisha.mangaplus` (`v2.8.0`) | [mangaplus/ENDPOINTS.md](./mangaplus/ENDPOINTS.md) |
 | **Auvalys** | `com.auvalys.music` (`v5.0.2`) | [auvalys/ENDPOINTS.md](./auvalys/ENDPOINTS.md) · [UI & Live Poster](./auvalys/UI_AND_FEATURES.md) |
 | **GreenTuber** | `by.green.tuber` (`v0.2.0.5`) | [greentuber/ENDPOINTS.md](./greentuber/ENDPOINTS.md) |
+| **AnimeLovers V2** | `com.animelovers.anime` (`v1.1.0`) | [animelovers/ENDPOINTS.md](./animelovers/ENDPOINTS.md) |
 
 ---
 
