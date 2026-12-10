@@ -13,6 +13,7 @@ Dokumentasi referensi endpoint API publik/katalog hasil inspeksi statis APK Andr
 | **MangaToon** | `mobi.mangatoon.comics.aphone` (`v3.39.05`) | [mangatoon/ENDPOINTS.md](./mangatoon/ENDPOINTS.md) |
 | **MANGA Plus by SHUEISHA** | `jp.co.shueisha.mangaplus` (`v2.8.0`) | [mangaplus/ENDPOINTS.md](./mangaplus/ENDPOINTS.md) |
 | **Auvalys** | `com.auvalys.music` (`v5.0.2`) | [auvalys/ENDPOINTS.md](./auvalys/ENDPOINTS.md) · [UI & Live Poster](./auvalys/UI_AND_FEATURES.md) |
+| **GreenTuber** | `by.green.tuber` (`v0.2.0.5`) | [greentuber/ENDPOINTS.md](./greentuber/ENDPOINTS.md) |
 
 ---
 
