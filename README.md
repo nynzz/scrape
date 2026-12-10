@@ -11,6 +11,7 @@ Dokumentasi referensi endpoint API publik/katalog hasil inspeksi statis APK Andr
 | Layanan | Package / Versi APK | Dokumentasi |
 |---|---|---|
 | **MangaToon** | `mobi.mangatoon.comics.aphone` (`v3.39.05`) | [mangatoon/ENDPOINTS.md](./mangatoon/ENDPOINTS.md) |
+| **MANGA Plus by SHUEISHA** | `jp.co.shueisha.mangaplus` (`v2.8.0`) | [mangaplus/ENDPOINTS.md](./mangaplus/ENDPOINTS.md) |
 
 ---
 
